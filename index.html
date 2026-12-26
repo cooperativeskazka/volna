@@ -281,6 +281,7 @@ h1{letter-spacing:-.052em}
 .bridge:after{display:block;content:"";height:1px;background:var(--line);margin:0 auto;width:min(100%,75em)}
 .horizon{height:clamp(120px,13.6vw,255px);position:relative;margin:0 calc(-1*var(--pad)) 3vw;overflow:visible}
 .dawn{position:absolute;left:41%;width:13.3%;height:auto;top:0;color:var(--bronze)}
+@media(min-width:901px){.dawn{width:min(13.3%,255px);left:calc(47.65% - min(6.65%,127.5px));}}
 .shore,.far-shore{background:var(--pic-isle) center/contain no-repeat;aspect-ratio:682/76;position:absolute}
 .shore{left:31%;width:44%;bottom:18%;z-index:1}
 .horizon .tide{top:32%;height:74%;opacity:.48}
